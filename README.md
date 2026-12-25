@@ -12,7 +12,7 @@
 
 ## بالعربي
 
-لانشر ماينكرافت (Java) بواجهة عربية كاملة من اليمين لليسار، وبالإنجليزي كمان.
+لانشر ماينكرافت بواجهة عربية كاملة من اليمين لليسار، وبالإنجليزي كمان. على ويندوز ولينكس وماك وأندرويد وآيفون وآيباد.
 
 - **تثبيت بضغطة** لـ Fabric وQuilt وForge وNeoForge، والجافا يتثبت تلقائياً
 - **مودات وحزم** من Modrinth وCurseForge مع صفحاتها الكاملة
@@ -23,13 +23,23 @@
 - **حالة Discord** وسجل اللعب، وتحديثات تلقائية
 
 ### التثبيت
-نزّل ملف `Zo7al Launcher_x.x.x_x64-setup.exe` من [الإصدارات](../../releases/latest) وشغّله. يحتاج Windows 10 أو أحدث.
+نزّل ملف جهازك من [آخر إصدار](../../releases/latest)، وخطوات كل جهاز مكتوبة في صفحة الإصدار:
+
+| جهازك | الملف |
+|---|---|
+| Windows 10 أو أحدث | `Zo7al-Launcher-Setup-x.x.x.exe` |
+| أندرويد | `Zo7al-Launcher-Android-x.x.x.apk` |
+| آيفون وآيباد (iOS 16 وفوق، توقّعه بنفسك) | `Zo7al-Launcher-iOS-x.x.x.ipa` |
+| لينكس (Ubuntu 24.04 أو أحدث) | `.AppImage` أو `.deb` |
+| ماك (macOS 11 وفوق) | `Mac-Apple-Silicon` أو `Mac-Intel` |
+
+Bedrock مع الكلاينت على ويندوز بس. على الجوال يفتح لعبتك المثبتة، وعلى لينكس والماك غير مدعوم.
 
 ---
 
 ## English
 
-A Minecraft: Java Edition launcher with a full Arabic (right-to-left) interface, and English too.
+A Minecraft launcher with a full Arabic (right-to-left) interface, and English too. For Windows, Linux, macOS, Android, iPhone and iPad.
 
 - **One-click** Fabric, Quilt, Forge and NeoForge, with Java installed for you
 - **Mods and modpacks** from Modrinth and CurseForge, with their full pages
@@ -40,7 +50,17 @@ A Minecraft: Java Edition launcher with a full Arabic (right-to-left) interface,
 - **Discord status**, play history and automatic updates
 
 ### Install
-Download `Zo7al Launcher_x.x.x_x64-setup.exe` from [Releases](../../releases/latest) and run it. Needs Windows 10 or newer.
+Download the file for your device from the [latest release](../../releases/latest). Its page has the steps for each one:
+
+| Your device | File |
+|---|---|
+| Windows 10 or newer | `Zo7al-Launcher-Setup-x.x.x.exe` |
+| Android | `Zo7al-Launcher-Android-x.x.x.apk` |
+| iPhone and iPad (iOS 16 or later, sign it yourself) | `Zo7al-Launcher-iOS-x.x.x.ipa` |
+| Linux (Ubuntu 24.04 or newer) | `.AppImage` or `.deb` |
+| Mac (macOS 11 or later) | `Mac-Apple-Silicon` or `Mac-Intel` |
+
+Bedrock with the client is for Windows only. On phones the launcher opens the game you installed; Linux and macOS are not supported.
 
 ---
 
