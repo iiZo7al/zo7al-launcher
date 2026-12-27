@@ -28,7 +28,9 @@
 | جهازك | الملف |
 |---|---|
 | Windows 10 أو أحدث | `Zo7al-Launcher-Setup-x.x.x.exe` |
+| Windows 32 بت | `Zo7al-Launcher-Setup-x.x.x-32bit.exe` |
 | أندرويد | `Zo7al-Launcher-Android-x.x.x.apk` |
+| أندرويد 32 بت (جوالات قديمة) | `Zo7al-Launcher-Android-32bit-x.x.x.apk` |
 | آيفون وآيباد (iOS 16 وفوق، توقّعه بنفسك) | `Zo7al-Launcher-iOS-x.x.x.ipa` |
 | لينكس (Ubuntu 24.04 أو أحدث) | `.AppImage` أو `.deb` |
 | ماك (macOS 11 وفوق) | `Mac-Apple-Silicon` أو `Mac-Intel` |
@@ -55,7 +57,9 @@ Download the file for your device from the [latest release](../../releases/lates
 | Your device | File |
 |---|---|
 | Windows 10 or newer | `Zo7al-Launcher-Setup-x.x.x.exe` |
+| 32-bit Windows | `Zo7al-Launcher-Setup-x.x.x-32bit.exe` |
 | Android | `Zo7al-Launcher-Android-x.x.x.apk` |
+| 32-bit Android (old phones) | `Zo7al-Launcher-Android-32bit-x.x.x.apk` |
 | iPhone and iPad (iOS 16 or later, sign it yourself) | `Zo7al-Launcher-iOS-x.x.x.ipa` |
 | Linux (Ubuntu 24.04 or newer) | `.AppImage` or `.deb` |
 | Mac (macOS 11 or later) | `Mac-Apple-Silicon` or `Mac-Intel` |
